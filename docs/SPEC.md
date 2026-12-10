@@ -55,10 +55,10 @@ never wiped, at most one notification a day by default.
 
 **Playful.** Celebrations, confetti, cute characters, satisfying sounds and mild comic reactions. Nothing tragic.
 
-- Dishes: a stickman stacks plates, they wobble and crash, and it still counts
+- Dishes: Kaos stacks plates, they wobble and crash, and it still counts
 - Laundry overload: socks fly out of the overflowing basket
 - Family Bank pay day: the kid's card taps and coins rain into the jar
-- Check-in: the meditating stickman floats up and a bird lands on his head
+- Check-in: Kaos, meditating, floats up and a bird lands on his head
 - Social battery low: a rain cloud, an umbrella and a cup of tea
 
 **Line we don't cross:** Never shame a family member for a low share or a low mood; children's screens stay calm and ad-free.
