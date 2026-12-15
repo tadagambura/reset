@@ -44,7 +44,7 @@ export default function Home() {
     const d = h.markDone(ch.id, memberId);
     const m = h.members.find((x) => x.id === memberId)!;
     track('core_action_completed', { what: 'chore', kid: m.kind === 'kid' });
-    if (m.kind === 'kid' && ch.reward > 0) celebrate({ scene: 'bank', emoji: '🪙', title: 'Pay day!', body: `${m.name}'s card taps and coins rain into the jar.` });
+    if (m.kind === 'kid' && ch.reward > 0) celebrate({ scene: 'bank', emoji: '💰', title: 'Pay day!', body: `${m.name}'s card taps and coins rain into the jar.` });
     else toast(`${ch.emoji} ${ch.name}: done by ${m.name}.`, { actionLabel: 'Undo', onAction: () => useHome.getState().undoDone(d) });
     setWho(null);
   };
