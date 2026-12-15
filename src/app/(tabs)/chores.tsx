@@ -10,7 +10,7 @@ import { Button, Card, Chip, Field, H1, IconButton, Muted, ProgressBar, Row, Scr
 import { fairness, fairnessNote, type Chore, type Schedule } from '@/domain/home';
 import { useHome } from '@/state/home';
 
-const EMOJIS = ['🍽️', '🧺', '🧹', '🗑️', '🛏️', '🛒', '🐶', '🪴', '🚿', '🍳'];
+const EMOJIS = ['🍽️', '🧺', '🧹', '🗑️', '🛏️', '🛒', '🐶', '🌿', '🚿', '🍳'];
 const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 const describe = (s: Schedule) => (s.type === 'daily' ? 'Every day' : s.type === 'weekly' ? `Every ${DAYS[s.day]}` : `Every ${s.days} days`);
 
