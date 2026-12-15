@@ -144,7 +144,7 @@ export default function Home() {
       <Section title="Tips for a lighter load">
         <CardLibrary pack={cardsRaw as CardPack} app="reset" />
       </Section>
-      <Muted center>Everything stays on this phone. Syncing between phones is coming.</Muted>
+      <Muted center>We never see any of this. Syncing between phones is coming.</Muted>
       <ArcadeEntry />
     </Screen>
   );
