@@ -3,7 +3,7 @@ import { expect, test, type Page } from '@playwright/test';
 async function setup(page: Page) {
   await page.goto('/');
   await expect(page.getByTestId('intro')).toBeVisible();
-  for (let i = 0; i < 3; i++) await page.getByTestId('intro-next').click();
+  await page.getByTestId('intro-start').click();
   await page.getByTestId('member-name').fill('Sam');
   await page.getByTestId('member-save').click();
   await expect(page.getByText('Today at home')).toBeVisible();
