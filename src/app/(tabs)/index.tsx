@@ -5,6 +5,7 @@ import { track } from '@/kit/analytics';
 import { useCelebrate } from '@/kit/celebrate';
 import { formatDay, relativeDay, todayKey } from '@/kit/dates';
 import { useFeedback } from '@/kit/feedback';
+import { spoken } from '@/kit/spoken';
 import { Body, Button, Card, Chip, H1, H2, Label, Muted, Row, Screen, Section, Sheet, Stack, Strong, Toggle } from '@/kit/ui';
 import { batteryLine, currentDue, doneOn, isDue, MOODS, type Chore } from '@/domain/home';
 import { AddMember } from '@/components/AddMember';
@@ -92,7 +93,7 @@ export default function Home() {
       </Section>
 
       {nextRenewal ? (
-        <Card onPress={() => router.push('/admin')} accessibilityLabel={`Next up: ${nextRenewal.name}, ${relativeDay(currentDue(nextRenewal, today), today)}`}>
+        <Card onPress={() => router.push('/admin')} accessibilityLabel={spoken('Next up', `${nextRenewal.name} · ${relativeDay(currentDue(nextRenewal, today), today)}`)}>
           <Label>Next up</Label>
           <Strong>{`${nextRenewal.emoji} ${nextRenewal.name} · ${relativeDay(currentDue(nextRenewal, today), today)}`}</Strong>
         </Card>
